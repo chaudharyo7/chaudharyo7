@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hey, I'm Yamandeep Chaudhary 👋
 
-<!--
-**chaudharyo7/chaudharyo7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cloud | DevOps | Python | Automation
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate interested in building reliable infrastructure, automating repetitive workflows, and exploring how technology can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with Linux, cloud platforms, Python and modern DevOps tools.
+
+### 🚀 What I'm working on
+
+- Exploring AWS and cloud infrastructure.
+- Learning Docker, Kubernetes and CI/CD.
+- Building Python-based automation systems.
+- Experimenting with infrastructure automation and deployment workflows.
+- Developing practical tools that solve everyday problems.
+
+### 🛠️ Technologies & Tools
+
+**Languages**
+- Python
+- Bash
+- SQL
+
+**Cloud & DevOps**
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- Linux
+- Git & GitHub
+
+**Development & Automation**
+- Flask
+- Selenium
+- Playwright
+- REST APIs
+- GitHub Actions
+
+### 📌 Currently Exploring
+
+- Cloud Infrastructure
+- DevOps Engineering
+- Infrastructure as Code
+- Containerization
+- Automation Engineering
+
+### 🌐 Connect With Me
+
+- Portfolio: https://yamandeep.in
+- GitHub: https://github.com/chaudharyo7
+
+---
+
+*Learning, building, experimenting and improving — one project at a time.*
