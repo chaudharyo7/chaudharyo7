@@ -1,56 +1,62 @@
-# Yamandeep Chaudhary
+# Hey, I'm Yamandeep Chaudhary 👋
 
 ### Cloud & DevOps | Python | Automation
 
-Building practical solutions through code, automation, and cloud technologies.
+I enjoy building practical software solutions, automating workflows, and exploring cloud technologies.
 
-I'm a Computer Science graduate interested in cloud infrastructure, DevOps engineering, and software automation. I enjoy exploring technologies, solving practical problems, and turning repetitive workflows into efficient systems.
+Currently focused on AWS, Linux, containerization, and building automation tools with Python.
 
-Currently learning, experimenting, and building projects that combine software engineering with infrastructure automation.
+Always learning, experimenting, and building something useful.
 
 ---
 
 ## About Me
 
-- ☁️ Exploring cloud infrastructure and AWS.
+- ☁️ Exploring AWS and cloud infrastructure.
 - ⚙️ Learning DevOps practices and infrastructure automation.
 - 🐍 Building Python-based tools and automation systems.
 - 🐧 Working with Linux and container technologies.
-- 🔍 Interested in building reliable, practical engineering solutions.
+- 🔍 Interested in reliable systems and practical engineering solutions.
+
+---
 
 ## Tech Stack
 
 **Languages & Development**
 
-![Python](https://skillicons.dev/icons?i=python,bash,flask)
 
-**Cloud & Infrastructure**
 
-![Cloud](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux)
+**Cloud & DevOps**
+
+
 
 **Tools & Platforms**
 
-![Tools](https://skillicons.dev/icons?i=git,github,githubactions,vscode,selenium)
 
-## Selected Work
 
-A few areas I've been actively building and experimenting with:
+---
 
-### HireRadar
-A company discovery and email extraction system that combines job-alert processing, website discovery, and automated email extraction.
+## What I'm Building
 
-### Automation Systems
-Python-based automation projects involving Gmail workflows, Telegram message processing, email extraction, and browser automation.
+**HireRadar**
 
-### Cloud & Infrastructure
-Hands-on experiments with AWS, Linux servers, Docker, and infrastructure management.
+Working on a company discovery and email extraction system involving job-alert processing, website discovery, and automated data extraction.
 
-### Personal Portfolio
-My personal website showcasing my background, technical interests, and work.
+**Automation Tools**
 
-🌐 **Explore:** [yamandeep.in](https://yamandeep.in)
+Building Python automation systems for email workflows, Telegram message processing, browser automation, and data extraction.
 
-*Some projects and repositories are currently private.*
+**Cloud & Infrastructure**
+
+Experimenting with AWS, Linux servers, Docker, and infrastructure management.
+
+**Personal Portfolio**
+
+My personal website showcasing my background, interests, and work.
+
+🌐 [yamandeep.in](https://yamandeep.in)
+
+*Some of my projects and repositories are currently private.*
 
 ---
 
@@ -65,15 +71,12 @@ My personal website showcasing my background, technical interests, and work.
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=flat-square)](https://yamandeep.in)
-[![GitHub](https://img.shields.io/badge/GitHub-chaudharyo7-181717?style=flat-square&logo=github)](https://github.com/chaudharyo7)
+\<p align="left">   \<a href="[https://yamandeep.in](https://yamandeep.in)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge)" alt="Portfolio"/>   \</a>   \<a href="[https://www.linkedin.com/in/chaudharyyaman](https://www.linkedin.com/in/chaudharyyaman)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/chaudharyo7](https://github.com/chaudharyo7)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a> \</p>
 
 ---
 
-<div align="center">
-
-**Build. Learn. Automate. Improve.**
-
-</div>
+\<p align="center">
+&#x20; \<b>Build. Learn. Automate. Improve.\</b>
+\</p>
