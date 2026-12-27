@@ -38,19 +38,13 @@ Always learning, experimenting, and building something useful.
 
 ## What I'm Building
 
-**HireRadar**
+Currently working on a few independent projects focused on solving practical problems through technology.
 
-Working on a company discovery and email extraction system involving job-alert processing, website discovery, and automated data extraction.
+Some involve automation, others explore different ways of making everyday workflows simpler and more efficient.
 
-**Automation Tools**
+I'm keeping the details under wraps for now. More to share when the time is right.
 
-Building Python automation systems for email workflows, Telegram message processing, browser automation, and data extraction.
-
-**Cloud & Infrastructure**
-
-Experimenting with AWS, Linux servers, Docker, and infrastructure management.
-
-**Personal Portfolio**
+**Stay tuned.** 👀
 
 My personal website showcasing my background, interests, and work.
 
