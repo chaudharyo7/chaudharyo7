@@ -71,12 +71,14 @@ My personal website showcasing my background, interests, and work.
 
 ---
 
-## Connect With Me
+## Let's Connect
 
-\<p align="left">   \<a href="[https://yamandeep.in](https://yamandeep.in)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge)" alt="Portfolio"/>   \</a>   \<a href="[https://www.linkedin.com/in/chaudharyyaman](https://www.linkedin.com/in/chaudharyyaman)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/chaudharyo7](https://github.com/chaudharyo7)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a> \</p>
+- 🌐 **Portfolio:** [yamandeep.in](https://yamandeep.in)
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/chaudharyyaman)
+- 🐙 **GitHub:** [chaudharyo7](https://github.com/chaudharyo7)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Build. Learn. Automate. Improve.\</b>
-\</p>
+<p align="center">
+  **Build. Learn. Automate. Improve.**
+</p>
